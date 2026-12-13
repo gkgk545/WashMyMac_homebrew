@@ -1,6 +1,6 @@
 cask "malkkeum" do
-  version "1.1.0"
-  sha256 "c27cacd48a020ed8a662fb0daa29640528071464abd975a38a527fa8ea35b17c"
+  version "1.1.1"
+  sha256 "ddda4f543ef72aa18e17b2ba2f57987659152003e9182b8b90da9181f13ea268"
 
   url "https://github.com/gkgk545/WashMyMac_homebrew/releases/download/v#{version}/Malkkeum-#{version}.zip"
   name "말끔"
